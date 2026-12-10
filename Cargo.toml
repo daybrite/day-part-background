@@ -56,6 +56,7 @@ frameworks = ["BackgroundTasks"]
 platform = "13.0"
 
 [package.metadata.day.android]
+proguard = ["platform/android/worker-room.pro"]
 gradle-dependencies = ["androidx.work:work-runtime:2.10.1"]
 java = ["platform/android"]
 permissions = ["android.permission.RECEIVE_BOOT_COMPLETED", "android.permission.ACCESS_NETWORK_STATE", "android.permission.WAKE_LOCK"]
